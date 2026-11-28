@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jabesh Daniel Ranjan J – Software Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14110d;--surface:#1d1912;--line:#3a3226;--text:#efe6d4;--muted:#a89c86;--gold:#e0a93b;--gold-ink:#14110d;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f0e2;--surface:#fffaf0;--line:#d8ccb2;--text:#241d10;--muted:#6d604a;--gold:#9a6a00;--gold-ink:#fffaf0;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#14110d;--surface:#1d1912;--line:#3a3226;--text:#efe6d4;--muted:#a89c86;--gold:#e0a93b;--gold-ink:#14110d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.65 "Schibsted Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding:1.25rem 0;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;padding:3rem 0 5rem}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.15rem;margin:1.5rem 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font-weight:600;color:var(--gold)}
+.btn.fill{background:var(--gold);color:var(--gold-ink)}
+.compass{width:100%;max-width:21rem;justify-self:center;filter:drop-shadow(0 0 40px rgba(224,169,59,.18))}
+.compass text{font-family:Fraunces,serif;fill:var(--muted);font-size:15px}
+#needle{transform-origin:150px 150px;transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:2rem}
+.glass{background:color-mix(in srgb,var(--surface) 80%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:1.75rem}
+.glass h3{font-size:1.6rem;margin-bottom:.75rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;padding:0;list-style:none}
+.tags li{font-size:.9rem;border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem}
+.job h3,.edu h3{font-size:1.25rem}
+.job small,.edu small{color:var(--gold);font-weight:500}
+.job p,.edu p{margin:.5rem 0 0;color:var(--muted)}
+.skills dt{font-family:Fraunces,serif;font-size:1.15rem;margin-top:1rem}
+.skills dd{margin:.15rem 0 0;color:var(--muted)}
+ul.plain{padding-left:1.2rem;margin:0;color:var(--muted)}
+ul.plain li{margin:.4rem 0}
+.contact a.big{font-family:Fraunces,serif;font-size:clamp(1.3rem,4vw,2.2rem);overflow-wrap:anywhere}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:1rem}.compass{max-width:15rem;order:-1}}
+@media (prefers-reduced-motion:reduce){#needle{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections">
+<a href="#about">About</a><a href="#projects">Project</a><a href="#experience">Internships</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="top">
+<div>
+<h1>Jabesh Daniel Ranjan J</h1>
+<p>Computer science student who builds clear, usable web interfaces and likes solving problems in Java and C++. Looking for a software developer role.</p>
+<div class="btns">
+<a class="btn fill" href="#projects">See my project</a>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+</div>
+<svg class="compass" viewBox="0 0 300 300" role="img" aria-label="Compass whose needle follows your cursor">
+<circle cx="150" cy="150" r="140" fill="var(--surface)" stroke="var(--gold)" stroke-width="2"/>
+<circle cx="150" cy="150" r="118" fill="none" stroke="var(--line)" stroke-width="1"/>
+<g stroke="var(--line)" stroke-width="2" id="ticks"></g>
+<text x="150" y="42" text-anchor="middle">N</text><text x="150" y="268" text-anchor="middle">S</text>
+<text x="40" y="155" text-anchor="middle">W</text><text x="260" y="155" text-anchor="middle">E</text>
+<g id="needle"><polygon points="150,48 162,150 138,150" fill="var(--gold)"/><polygon points="150,252 162,150 138,150" fill="var(--line)"/></g>
+<circle cx="150" cy="150" r="8" fill="var(--bg)" stroke="var(--gold)" stroke-width="2"/>
+</svg>
+</header>
+</div>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p style="max-width:40rem">I'm a B.E. Computer Science and Engineering student at Velammal Engineering College. I work in Java, C++ and data structures and algorithms, and I build for the web with HTML, CSS and JavaScript. I was selected among the Top 100 Coders at my college through a competitive coding assessment.</p>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Project</h2>
+<article class="glass">
+<h3>Civic Compass</h3>
+<p style="max-width:42rem;color:var(--muted)">A frontend that brings scholarship information into one place so students can find opportunities without searching site by site. I focused on an intuitive interface and used AI-assisted discovery and cloud-based services to make it easier to reach and use.</p>
+<ul class="tags"><li>Frontend</li><li>UI design</li><li>AI-assisted discovery</li><li>Cloud services</li></ul>
+</article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Internships</h2>
+<div class="grid">
+<article class="glass job"><h3>Web Development Intern</h3><small>TechVedhu</small>
+<p>Built responsive, user-friendly web interfaces with HTML, CSS and JavaScript.</p></article>
+<article class="glass job"><h3>Digital Marketing Intern</h3><small>Weboin</small>
+<p>Created branded posts and videos for several social platforms, managed publishing, and used Canva and AI-based tools.</p></article>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="grid">
+<article class="glass edu"><h3>Velammal Engineering College</h3><small>2024 – 2028</small><p>B.E. Computer Science and Engineering. Current CGPA 7.66.</p></article>
+<article class="glass edu"><h3>Sethu Bhaskara Matriculation Higher Secondary School</h3><small>2022 – 2024</small><p>HSC: 88.6%</p></article>
+<article class="glass edu"><h3>Sri Vidhya Nikethan Matriculation School</h3><small>2021 – 2022</small><p>SSLC: 91.8%</p></article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills and certifications</h2>
+<div class="grid">
+<dl class="skills" style="margin:0">
+<dt>Languages</dt><dd>Java, C++, SQL (basic)</dd>
+<dt>Web</dt><dd>HTML, CSS, JavaScript</dd>
+<dt>Database</dt><dd>MySQL</dd>
+<dt>Tools</dt><dd>GitHub, VS Code, Figma, PowerPoint</dd>
+<dt>Working style</dt><dd>Problem-solving, analytical thinking, adaptability</dd>
+</dl>
+<div>
+<h3 style="font-size:1.15rem;margin-top:1rem">Certifications</h3>
+<ul class="plain" style="margin-top:.6rem">
+<li>HTML Advanced, Udemy</li>
+<li>AWS Generative AI, Amazon Web Services</li>
+<li>AWS Cloud Certification, Amazon Web Services</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<p style="color:var(--muted)">Open to software developer roles. Email is the fastest way to reach me.</p>
+<p><a class="big" href="mailto:jayanithisundar@gmail.com">jayanithisundar@gmail.com</a></p>
+<div class="btns" style="margin-top:1.25rem">
+<a class="btn" href="https://linkedin.com/in/jabesh-daniel-ranjan-j" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Jabesh29" rel="noopener">GitHub</a>
+</div>
+</div></section>
+
+<div class="wrap"><footer>© Jabesh Daniel Ranjan J</footer></div>
+
+<script>
+(function(){
+var g=document.getElementById('ticks'),s='';
+for(var i=0;i<72;i++){var a=i*5*Math.PI/180,long=i%6===0,r1=long?118:124,r2=132;
+s+='<line x1="'+(150+r1*Math.sin(a)).toFixed(1)+'" y1="'+(150-r1*Math.cos(a)).toFixed(1)+'" x2="'+(150+r2*Math.sin(a)).toFixed(1)+'" y2="'+(150-r2*Math.cos(a)).toFixed(1)+'"/>';}
+g.innerHTML=s;
+var n=document.getElementById('needle'),svg=document.querySelector('.compass');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function aim(x,y){var r=svg.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2);
+n.style.transform='rotate('+(Math.atan2(dx,-dy)*180/Math.PI).toFixed(1)+'deg)';}
+addEventListener('pointermove',function(e){aim(e.clientX,e.clientY)});
+addEventListener('touchmove',function(e){var t=e.touches[0];aim(t.clientX,t.clientY)},{passive:true});
+})();
+</script>
+</body>
+</html>
